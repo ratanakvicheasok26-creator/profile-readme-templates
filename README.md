@@ -161,7 +161,7 @@ These templates use optional public services that many GitHub profiles rely on:
 
 - [Shields.io](https://shields.io/) for badges
 - [Readme Typing SVG](https://github.com/DenverCoder1/readme-typing-svg) for typing text
-- [GitHub Readme Stats](https://github.com/anuraghazra/github-readme-stats) for stats cards
+- [GitHub Profile Summary Cards](https://github.com/vn7n24fzkq/github-profile-summary-cards) for summary and language cards
 - [Streak Stats](https://github.com/DenverCoder1/github-readme-streak-stats) for streak cards
 - [Platane/snk](https://github.com/Platane/snk) for the optional contribution snake
 

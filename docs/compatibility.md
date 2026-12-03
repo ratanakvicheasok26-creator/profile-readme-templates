@@ -82,7 +82,7 @@ Some templates use optional services:
 
 - Shields.io badges
 - Readme Typing SVG
-- GitHub Readme Stats
+- GitHub Profile Summary Cards
 - Streak Stats
 - Platane/snk for the snake
 

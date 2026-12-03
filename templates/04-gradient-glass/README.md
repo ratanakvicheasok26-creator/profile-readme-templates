@@ -46,9 +46,9 @@ I'm **YOUR_NAME**, a **YOUR_ROLE** based in **YOUR_LOCATION**. I care about thou
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=0B1020&title_color=A78BFA&icon_color=2A9D8F&text_color=C9D1D9&ring_color=E9C46A" alt="GitHub stats"/>
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YOUR_USERNAME&theme=github_dark" alt="GitHub profile summary"/>
 
-<img height="165" src="https://streak-stats.demolab.com/?user=YOUR_USERNAME&theme=dark&hide_border=true&background=0B1020&ring=A78BFA&fire=E9C46A&currStreakLabel=A78BFA&sideLabels=C9D1D9&dates=8B949E" alt="GitHub streak"/>
+<img width="100%" src="https://streak-stats.demolab.com/?user=YOUR_USERNAME&theme=dark&hide_border=true&background=0B1020&ring=A78BFA&fire=E9C46A&currStreakLabel=A78BFA&sideLabels=C9D1D9&dates=8B949E" alt="GitHub streak"/>
 
 </div>
 

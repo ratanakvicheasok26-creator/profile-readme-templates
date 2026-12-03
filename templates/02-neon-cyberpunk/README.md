@@ -55,9 +55,9 @@ I build at the intersection of **code, design, and experimentation**. Currently 
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=05010D&title_color=22D3EE&icon_color=A78BFA&text_color=C9D1D9&ring_color=F472B6" alt="GitHub stats"/>
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YOUR_USERNAME&theme=radical" alt="GitHub profile summary"/>
 
-<img height="165" src="https://streak-stats.demolab.com/?user=YOUR_USERNAME&theme=dark&hide_border=true&background=05010D&ring=22D3EE&fire=F472B6&currStreakLabel=22D3EE&sideLabels=C9D1D9&dates=8B949E" alt="GitHub streak"/>
+<img width="100%" src="https://streak-stats.demolab.com/?user=YOUR_USERNAME&theme=dark&hide_border=true&background=05010D&ring=22D3EE&fire=F472B6&currStreakLabel=22D3EE&sideLabels=C9D1D9&dates=8B949E" alt="GitHub streak"/>
 
 </div>
 
