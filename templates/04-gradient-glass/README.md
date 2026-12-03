@@ -46,9 +46,9 @@ I'm **YOUR_NAME**, a **YOUR_ROLE** based in **YOUR_LOCATION**. I care about thou
 
 <div align="center">
 
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YOUR_USERNAME&theme=github_dark" alt="GitHub profile summary"/>
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=octocat&theme=github_dark" alt="GitHub profile summary"/>
 
-<img width="100%" src="https://streak-stats.demolab.com/?user=YOUR_USERNAME&theme=dark&hide_border=true&background=0B1020&ring=A78BFA&fire=E9C46A&currStreakLabel=A78BFA&sideLabels=C9D1D9&dates=8B949E" alt="GitHub streak"/>
+<img width="100%" src="https://streak-stats.demolab.com/?user=octocat&theme=dark&hide_border=true&background=0B1020&ring=A78BFA&fire=E9C46A&currStreakLabel=A78BFA&sideLabels=C9D1D9&dates=8B949E" alt="GitHub streak"/>
 
 </div>
 
@@ -58,10 +58,10 @@ I'm **YOUR_NAME**, a **YOUR_ROLE** based in **YOUR_LOCATION**. I care about thou
 
 <div align="center">
 
-<a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://t.me/YOUR_TELEGRAM"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white"/></a>
-<a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://YOUR_PORTFOLIO"><img src="https://img.shields.io/badge/Portfolio-A78BFA?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+<a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://t.me/YOUR_TELEGRAM"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
+<a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://YOUR_PORTFOLIO"><img src="https://img.shields.io/badge/Portfolio-A78BFA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
 
 </div>
 

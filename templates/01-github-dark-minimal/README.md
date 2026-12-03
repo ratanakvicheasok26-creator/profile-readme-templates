@@ -46,11 +46,11 @@ I'm **YOUR_NAME**, a **YOUR_ROLE** based in **YOUR_LOCATION**. I study at **YOUR
 
 <div align="center">
 
-<img height="165" src="https://streak-stats.demolab.com/?user=YOUR_USERNAME&theme=dark&hide_border=true&background=0D1117&ring=2A9D8F&fire=E9C46A&currStreakLabel=2A9D8F&sideLabels=C9D1D9&dates=8B949E" alt="GitHub streak"/>
+<img height="165" src="https://streak-stats.demolab.com/?user=octocat&theme=dark&hide_border=true&background=0D1117&ring=2A9D8F&fire=E9C46A&currStreakLabel=2A9D8F&sideLabels=C9D1D9&dates=8B949E" alt="GitHub streak"/>
 
 <br><br>
 
-<a href="https://github.com/YOUR_USERNAME?tab=followers"><img src="https://img.shields.io/github/followers/YOUR_USERNAME?style=for-the-badge&logo=github&color=2A9D8F&labelColor=0D1117" alt="Followers"/></a>
+<a href="https://github.com/YOUR_USERNAME?tab=followers"><img src="https://img.shields.io/github/followers/octocat?style=for-the-badge&logo=github&color=2A9D8F&labelColor=0D1117" alt="Followers"/></a>
 <a href="https://github.com/YOUR_USERNAME?tab=repositories"><img src="https://img.shields.io/badge/Repositories-View%20All-E9C46A?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" alt="Repositories"/></a>
 <a href="https://github.com/YOUR_USERNAME?tab=stars"><img src="https://img.shields.io/badge/Stars-View%20All-2A5298?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" alt="Stars"/></a>
 
@@ -62,10 +62,10 @@ I'm **YOUR_NAME**, a **YOUR_ROLE** based in **YOUR_LOCATION**. I study at **YOUR
 
 <div align="center">
 
-<a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://t.me/YOUR_TELEGRAM"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white"/></a>
-<a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://github.com/YOUR_USERNAME"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://t.me/YOUR_TELEGRAM"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
+<a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://github.com/YOUR_USERNAME"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 
 </div>
 

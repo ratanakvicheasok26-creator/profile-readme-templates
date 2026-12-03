@@ -24,6 +24,7 @@ Keep the `assets/` folder so the image paths stay correct.
 |---|---|
 | `YOUR_NAME` | Your display name |
 | `YOUR_USERNAME` | Your GitHub username |
+| `octocat` | Demo username in stats image URLs. Replace it with your GitHub username. |
 | `YOUR_ROLE` | Your role or title |
 | `YOUR_LOCATION` | Your city and country |
 | `YOUR_UNIVERSITY` | Your school or university |

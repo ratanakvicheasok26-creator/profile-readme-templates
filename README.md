@@ -104,7 +104,7 @@ Bold hero, project table, and room to show your personality.<br/>
 
 1. Create a **public** repository named exactly your GitHub username: `YOUR_USERNAME/YOUR_USERNAME`.
 2. Open a template folder and copy its `README.md` and `assets/` folder into your profile repo.
-3. Replace the placeholders listed in the template's `SETUP.md`.
+3. Replace the placeholders listed in the template's `SETUP.md`, including the demo stats username `octocat`.
 4. Commit and push.
 5. Open `https://github.com/YOUR_USERNAME`.
 
@@ -126,6 +126,8 @@ templates/01-github-dark-minimal/
 ```
 
 Each template includes a hero, about section, tech stack, GitHub activity, contact links, and a footer. Sections you do not need can simply be deleted.
+
+Stats previews use the real demo account `octocat` so they never show an error. Replace `octocat` with your GitHub username when you copy a template.
 
 <br>
 

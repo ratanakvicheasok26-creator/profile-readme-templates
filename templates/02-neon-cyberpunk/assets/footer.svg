@@ -1,26 +1,70 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="80" viewBox="0 0 1200 80" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="100" viewBox="0 0 1200 100" role="img" aria-labelledby="title desc">
   <title id="title">Neon Cyberpunk footer</title>
-  <desc id="desc">A neon divider with pulsing dots and a connect message.</desc>
+  <desc id="desc">A glowing neon line with a connect pill, animated dots, and a soft grid background.</desc>
   <defs>
     <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#22D3EE"/>
       <stop offset="0.5" stop-color="#A78BFA"/>
       <stop offset="1" stop-color="#F472B6"/>
     </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="0.2" stop-color="#22D3EE" stop-opacity="0.7"/>
+      <stop offset="0.5" stop-color="#A78BFA" stop-opacity="1"/>
+      <stop offset="0.8" stop-color="#F472B6" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#F472B6" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#22D3EE" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <clipPath id="pillClip">
+      <rect x="420" y="22" width="360" height="44" rx="22"/>
+    </clipPath>
+    <filter id="glow" x="-20%" y="-200%" width="140%" height="500%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
     <style>
-      .line { fill:none; stroke:url(#neon); stroke-width:2; stroke-dasharray:1200; opacity:1; animation:draw 2.2s ease-out both; }
-      .dot { animation:pulse 1.8s ease-in-out infinite; transform-box:fill-box; transform-origin:center; }
-      .label { fill:#67E8F9; font-family:Consolas,'Courier New',monospace; font-size:12px; font-weight:700; letter-spacing:4px; text-anchor:middle; opacity:1; animation:fadeIn 1s ease-out .7s both; }
+      .grid { animation:drift 16s linear infinite; }
+      .line { fill:none; stroke:url(#fade); stroke-width:2; stroke-dasharray:1200; animation:draw 2.4s ease-out both; }
+      .pill { animation:rise .8s ease-out .2s both; }
+      .border { fill:#0B0420; stroke:url(#neon); stroke-width:1.5; animation:borderPulse 4s ease-in-out 1s infinite; }
+      .sweep { animation:sweep 5s ease-in-out infinite; }
+      .label { fill:#A5F3FC; font-family:Consolas,'Courier New',monospace; font-size:13px; font-weight:700; letter-spacing:4px; text-anchor:middle; animation:fadeIn 1s ease-out .45s both; }
+      .meta { fill:#8B949E; font-family:Consolas,'Courier New',monospace; font-size:10px; font-weight:600; letter-spacing:2px; text-anchor:middle; animation:fadeIn 1s ease-out .9s both; }
+      .dot { animation:pulse 2.4s ease-in-out infinite; transform-box:fill-box; transform-origin:center; }
+      .dot:nth-of-type(2) { animation-delay:.35s; }
+      .dot:nth-of-type(3) { animation-delay:.7s; }
       @keyframes draw { 0% { stroke-dashoffset:1200; } 100% { stroke-dashoffset:0; } }
-      @keyframes pulse { 0%,100% { opacity:.45; transform:scale(1); } 50% { opacity:1; transform:scale(1.6); } }
+      @keyframes drift { 0% { transform:translateX(0); } 100% { transform:translateX(40px); } }
+      @keyframes rise { 0% { opacity:0; transform:translateY(6px); } 100% { opacity:1; transform:translateY(0); } }
       @keyframes fadeIn { 0% { opacity:0; } 100% { opacity:1; } }
+      @keyframes borderPulse { 0%,100% { opacity:.75; } 50% { opacity:1; } }
+      @keyframes sweep { 0% { transform:translateX(-160px); } 60%,100% { transform:translateX(920px); } }
+      @keyframes pulse { 0%,100% { opacity:.35; transform:scale(1); } 50% { opacity:1; transform:scale(1.7); } }
       @media (prefers-reduced-motion: reduce) { * { animation:none !important; } }
     </style>
   </defs>
-  <rect width="1200" height="80" fill="#05010D"/>
-  <path d="M0 40H1200" class="line"/>
-  <circle cx="540" cy="40" r="4" fill="#22D3EE" class="dot"/>
-  <circle cx="600" cy="40" r="4" fill="#A78BFA" class="dot"/>
-  <circle cx="660" cy="40" r="4" fill="#F472B6" class="dot"/>
-  <text x="600" y="66" class="label">LET'S CONNECT</text>
+  <rect width="1200" height="100" fill="#05010D"/>
+  <rect x="-40" y="0" width="1280" height="100" fill="url(#grid)" class="grid"/>
+  <path d="M0 70H1200" class="line" filter="url(#glow)"/>
+  <g class="pill">
+    <rect x="420" y="22" width="360" height="44" rx="22" class="border"/>
+    <g clip-path="url(#pillClip)">
+      <rect x="-120" y="14" width="140" height="60" fill="url(#shine)" class="sweep"/>
+    </g>
+    <text x="600" y="49" class="label">LET'S CONNECT</text>
+  </g>
+  <circle cx="540" cy="70" r="4" fill="#22D3EE" class="dot"/>
+  <circle cx="600" cy="70" r="4" fill="#A78BFA" class="dot"/>
+  <circle cx="660" cy="70" r="4" fill="#F472B6" class="dot"/>
+  <text x="600" y="92" class="meta">OPEN TO COLLABORATION</text>
 </svg>
