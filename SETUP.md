@@ -69,6 +69,10 @@ Search your copied `README.md` for these placeholders and replace them:
 | `YOUR_INTERESTS` | Topics you enjoy |
 | `YOUR_TOPICS` | Topics people can ask you about |
 | `YOUR_GOAL` | What you are looking for |
+| `YOUR_AVAILABILITY` | e.g. Open to internships |
+| `YOUR_NOW_LEARNING` | One sentence about what you are learning |
+| `YOUR_NOW_BUILDING` | One sentence about what you are building |
+| `YOUR_NOW_EXPLORING` | One sentence about what you are exploring |
 | `YOUR_EMAIL` | Your email address |
 | `YOUR_TELEGRAM` | Your Telegram username |
 | `YOUR_LINKEDIN` | Your LinkedIn username |

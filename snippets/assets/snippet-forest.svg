@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200" role="img" aria-labelledby="title desc">
+  <title id="title">Forest Nature hero snippet</title>
+  <desc id="desc">A compact forest banner with layered trees, drifting fireflies, and a soft name.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#04140F"/>
+      <stop offset="0.6" stop-color="#0B2B21"/>
+      <stop offset="1" stop-color="#071A14"/>
+    </linearGradient>
+    <linearGradient id="nameFill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F0FDF4"/>
+      <stop offset="0.55" stop-color="#A7F3D0"/>
+      <stop offset="1" stop-color="#A3E635"/>
+      <animate attributeName="x1" values="0;1;0" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1;0;1" dur="9s" repeatCount="indefinite"/>
+    </linearGradient>
+    <radialGradient id="light" cx="50%" cy="0%" r="80%">
+      <stop offset="0" stop-color="#FBBF24" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#FBBF24" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .light { animation:breathe 8s ease-in-out infinite; transform-box:fill-box; transform-origin:center; }
+      .firefly { animation:drift 6s ease-in-out infinite; transform-box:fill-box; transform-origin:center; }
+      .f2 { animation-delay:1.2s; }
+      .f3 { animation-delay:2.4s; }
+      .f4 { animation-delay:3.1s; }
+      .trees { animation:riseUp 1.2s ease-out .2s both; }
+      .eyebrow { fill:#A7F3D0; font-family:'Segoe UI',Helvetica,Arial,sans-serif; font-size:12px; font-weight:700; letter-spacing:5px; text-anchor:middle; animation:fadeUp .7s ease-out .1s both; }
+      .name { fill:url(#nameFill); font-family:'Segoe UI',Helvetica,Arial,sans-serif; font-size:56px; font-weight:800; letter-spacing:-1px; text-anchor:middle; animation:fadeUp .9s cubic-bezier(.2,.7,.2,1) .2s both; }
+      .tagline { fill:#D1FAE5; font-family:'Segoe UI',Helvetica,Arial,sans-serif; font-size:17px; text-anchor:middle; animation:fadeUp .9s ease-out .45s both; }
+      @keyframes fadeUp { 0% { opacity:0; transform:translateY(14px); } 100% { opacity:1; transform:translateY(0); } }
+      @keyframes riseUp { 0% { transform:translateY(24px); opacity:0; } 100% { transform:translateY(0); opacity:1; } }
+      @keyframes breathe { 0%,100% { opacity:.55; transform:scale(1); } 50% { opacity:1; transform:scale(1.05); } }
+      @keyframes drift { 0%,100% { transform:translate(0,0); opacity:.4; } 50% { transform:translate(12px,-8px); opacity:1; } }
+      @media (prefers-reduced-motion: reduce) { * { animation:none !important; } }
+    </style>
+  </defs>
+  <rect width="1200" height="200" fill="url(#bg)"/>
+  <ellipse cx="600" cy="30" rx="520" ry="140" fill="url(#light)" class="light"/>
+  <circle cx="220" cy="90" r="2.5" fill="#FBBF24" class="firefly"/>
+  <circle cx="360" cy="60" r="2" fill="#FDE68A" class="firefly f2"/>
+  <circle cx="820" cy="70" r="2.5" fill="#FDE68A" class="firefly f3"/>
+  <circle cx="980" cy="100" r="2" fill="#FBBF24" class="firefly f4"/>
+  <text x="600" y="52" class="eyebrow">GROWING IN THE WILD</text>
+  <text x="600" y="112" class="name">Your Name</text>
+  <text x="600" y="144" class="tagline">Quiet progress, deep roots, strong code.</text>
+  <g class="trees">
+    <path d="M0 200V168l50-34 50 34v32z" fill="#166534" fill-opacity="0.55"/>
+    <path d="M90 200V160l58-44 58 44v40z" fill="#14532D" fill-opacity="0.7"/>
+    <path d="M1000 200V164l58-38 58 38v36z" fill="#166534" fill-opacity="0.55"/>
+    <path d="M1100 200V172l50-32 50 32v28z" fill="#14532D" fill-opacity="0.7"/>
+    <path d="M0 200 C 220 178, 380 188, 600 184 S 980 174, 1200 188 V200 Z" fill="#04140F"/>
+  </g>
+</svg>

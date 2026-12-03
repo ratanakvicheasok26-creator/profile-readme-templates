@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200" role="img" aria-labelledby="title desc">
+  <title id="title">Synthwave Sunset hero snippet</title>
+  <desc id="desc">A compact synthwave banner with a striped sun, neon grid, and chrome-style text.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#12002B"/>
+      <stop offset="0.6" stop-color="#3B0A57"/>
+      <stop offset="1" stop-color="#8B1A6B"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FDE047"/>
+      <stop offset="0.5" stop-color="#FB923C"/>
+      <stop offset="1" stop-color="#EC4899"/>
+    </linearGradient>
+    <linearGradient id="nameFill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#67E8F9"/>
+      <stop offset="0.45" stop-color="#F0ABFC"/>
+      <stop offset="1" stop-color="#FDE047"/>
+      <animate attributeName="x1" values="0;1;0" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1;0;1" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="sunClip"><circle cx="600" cy="104" r="78"/></clipPath>
+    <style>
+      .sun { animation:pulse 8s ease-in-out infinite; transform-box:fill-box; transform-origin:center; }
+      .bars { animation:drift 6s linear infinite; }
+      .grid { animation:scroll 4s linear infinite; }
+      .eyebrow { fill:#FDE047; font-family:Consolas,'Courier New',monospace; font-size:12px; font-weight:700; letter-spacing:6px; text-anchor:middle; animation:fadeUp .7s ease-out .1s both; }
+      .name { fill:url(#nameFill); font-family:'Arial Black','Segoe UI',sans-serif; font-size:54px; font-weight:900; letter-spacing:6px; text-anchor:middle; filter:url(#glow); animation:fadeUp .9s cubic-bezier(.2,.7,.2,1) .2s both; }
+      .tagline { fill:#FDF4FF; font-family:Consolas,'Courier New',monospace; font-size:14px; letter-spacing:3px; text-anchor:middle; animation:fadeUp .9s ease-out .45s both; }
+      @keyframes fadeUp { 0% { opacity:0; transform:translateY(14px); } 100% { opacity:1; transform:translateY(0); } }
+      @keyframes pulse { 0%,100% { opacity:.9; transform:scale(1); } 50% { opacity:1; transform:scale(1.04); } }
+      @keyframes drift { 0% { transform:translateY(0); } 100% { transform:translateY(18px); } }
+      @keyframes scroll { 0% { transform:translateY(0); } 100% { transform:translateY(18px); } }
+      @media (prefers-reduced-motion: reduce) { * { animation:none !important; } }
+    </style>
+  </defs>
+  <rect width="1200" height="200" fill="url(#sky)"/>
+  <g class="sun">
+    <circle cx="600" cy="104" r="78" fill="url(#sun)"/>
+    <g clip-path="url(#sunClip)">
+      <g class="bars">
+        <rect x="510" y="90" width="180" height="6" fill="#12002B"/>
+        <rect x="510" y="106" width="180" height="5" fill="#12002B"/>
+        <rect x="510" y="120" width="180" height="7" fill="#12002B"/>
+        <rect x="510" y="138" width="180" height="9" fill="#12002B"/>
+        <rect x="510" y="158" width="180" height="12" fill="#12002B"/>
+      </g>
+    </g>
+  </g>
+  <rect x="0" y="140" width="1200" height="60" fill="#0B0014" fill-opacity="0.75"/>
+  <g stroke="#F472B6" stroke-opacity="0.5" stroke-width="1.2" class="grid">
+    <path d="M0 154H1200"/>
+    <path d="M0 168H1200"/>
+    <path d="M0 184H1200"/>
+    <path d="M600 140L260 200"/>
+    <path d="M600 140L420 200"/>
+    <path d="M600 140L520 200"/>
+    <path d="M600 140L600 200"/>
+    <path d="M600 140L680 200"/>
+    <path d="M600 140L780 200"/>
+    <path d="M600 140L940 200"/>
+  </g>
+  <text x="600" y="40" class="eyebrow">SYNTHWAVE / NIGHT DRIVE</text>
+  <text x="600" y="94" class="name">YOUR NAME</text>
+  <text x="600" y="124" class="tagline">CODE · DESIGN · NEON DREAMS</text>
+</svg>

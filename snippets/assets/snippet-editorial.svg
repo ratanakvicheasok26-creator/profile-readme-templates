@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200" role="img" aria-labelledby="title desc">
+  <title id="title">Editorial Mono hero snippet</title>
+  <desc id="desc">A compact monochrome magazine banner with serif type, thin rules, and a red accent.</desc>
+  <defs>
+    <style>
+      .rule { fill:#111111; transform-box:fill-box; transform-origin:left center; animation:grow .9s cubic-bezier(.2,.7,.2,1) both; }
+      .r1 { animation-delay:.1s; }
+      .r2 { animation-delay:.3s; }
+      .eyebrow { fill:#6B6B6B; font-family:Georgia,'Times New Roman',serif; font-size:12px; letter-spacing:5px; animation:fadeUp .7s ease-out .15s both; }
+      .name { fill:#111111; font-family:Georgia,'Times New Roman',serif; font-size:62px; font-weight:400; letter-spacing:-2px; animation:fadeUp .9s cubic-bezier(.2,.7,.2,1) .3s both; }
+      .tagline { fill:#333333; font-family:Georgia,'Times New Roman',serif; font-size:17px; font-style:italic; animation:fadeUp .9s ease-out .5s both; }
+      .meta { fill:#6B6B6B; font-family:'Segoe UI',Helvetica,Arial,sans-serif; font-size:10px; letter-spacing:3px; animation:fadeUp .9s ease-out .65s both; }
+      .accent { animation:pulse 5s ease-in-out infinite; transform-box:fill-box; transform-origin:center; }
+      @keyframes fadeUp { 0% { opacity:0; transform:translateY(12px); } 100% { opacity:1; transform:translateY(0); } }
+      @keyframes grow { 0% { transform:scaleX(0); } 100% { transform:scaleX(1); } }
+      @keyframes pulse { 0%,100% { opacity:.6; transform:scale(1); } 50% { opacity:1; transform:scale(1.15); } }
+      @media (prefers-reduced-motion: reduce) { * { animation:none !important; } }
+    </style>
+  </defs>
+  <rect width="1200" height="200" fill="#F5F3EE"/>
+  <rect x="80" y="32" width="1040" height="1" class="rule r1"/>
+  <text x="80" y="56" class="eyebrow">PORTFOLIO / YOUR_LOCATION</text>
+  <text x="1120" y="56" class="meta" text-anchor="end">EST. 2026</text>
+  <text x="80" y="118" class="name">Your Name</text>
+  <text x="80" y="148" class="tagline">Developer, writer, and careful builder.</text>
+  <text x="80" y="172" class="meta">STUDENT — DEVELOPER — CREATOR</text>
+  <circle cx="1032" cy="140" r="6" fill="#B91C1C" class="accent"/>
+  <rect x="80" y="184" width="1040" height="1" class="rule r2"/>
+</svg>

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+  <title id="title">Rainbow Playful profile hero</title>
+  <desc id="desc">A bright cream banner with a rainbow arc, floating confetti, and a colorful name.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFDF5"/>
+      <stop offset="0.5" stop-color="#FFF7ED"/>
+      <stop offset="1" stop-color="#FEFCE8"/>
+    </linearGradient>
+    <linearGradient id="rainbow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#EF4444"/>
+      <stop offset="0.25" stop-color="#F59E0B"/>
+      <stop offset="0.5" stop-color="#22C55E"/>
+      <stop offset="0.75" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#A855F7"/>
+      <animate attributeName="x1" values="0;1;0" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1;0;1" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#FDE047" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#FDE047" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .confetti { transform-box:fill-box; transform-origin:center; }
+      .c1 { animation:float1 6s ease-in-out infinite; }
+      .c2 { animation:float2 7s ease-in-out .5s infinite; }
+      .c3 { animation:float3 5.5s ease-in-out 1s infinite; }
+      .c4 { animation:float1 8s ease-in-out 1.5s infinite; }
+      .c5 { animation:float2 6.5s ease-in-out 2s infinite; }
+      .c6 { animation:float3 7.5s ease-in-out .8s infinite; }
+      .halo { animation:breathe 6s ease-in-out infinite; transform-box:fill-box; transform-origin:center; }
+      .arc { stroke-dasharray:900; animation:draw 2s ease-out .2s both, hue 10s linear infinite; }
+      .eyebrow { fill:#9A3412; font-family:'Segoe UI',Helvetica,Arial,sans-serif; font-size:13px; font-weight:800; letter-spacing:5px; text-anchor:middle; opacity:1; animation:fadeUp .8s ease-out .1s both; }
+      .name { fill:url(#rainbow); font-family:'Segoe UI',Helvetica,Arial,sans-serif; font-size:70px; font-weight:800; letter-spacing:-2px; text-anchor:middle; opacity:1; animation:fadeUp .9s cubic-bezier(.2,.7,.2,1) .25s both, bob 4s ease-in-out 1.4s infinite; }
+      .tagline { fill:#44403C; font-family:'Segoe UI',Helvetica,Arial,sans-serif; font-size:20px; text-anchor:middle; opacity:1; animation:fadeUp .9s ease-out .5s both; }
+      .note { fill:#78716C; font-family:'Segoe UI',Helvetica,Arial,sans-serif; font-size:13px; letter-spacing:1px; text-anchor:middle; opacity:1; animation:fadeUp .9s ease-out .7s both; }
+      @keyframes fadeUp { 0% { opacity:0; transform:translateY(16px); } 100% { opacity:1; transform:translateY(0); } }
+      @keyframes draw { 0% { stroke-dashoffset:900; } 100% { stroke-dashoffset:0; } }
+      @keyframes hue { 0% { filter:hue-rotate(0deg); } 100% { filter:hue-rotate(360deg); } }
+      @keyframes bob { 0%,100% { transform:translateY(0); } 50% { transform:translateY(-6px); } }
+      @keyframes float1 { 0%,100% { transform:translateY(0) rotate(0deg); } 50% { transform:translateY(-12px) rotate(12deg); } }
+      @keyframes float2 { 0%,100% { transform:translateY(0) rotate(0deg); } 50% { transform:translateY(10px) rotate(-14deg); } }
+      @keyframes float3 { 0%,100% { transform:translateY(0) rotate(0deg); } 50% { transform:translateY(-8px) rotate(20deg); } }
+      @keyframes breathe { 0%,100% { opacity:.6; transform:scale(1); } 50% { opacity:1; transform:scale(1.06); } }
+      @media (prefers-reduced-motion: reduce) { * { animation:none !important; } }
+    </style>
+  </defs>
+  <rect width="1200" height="280" fill="url(#bg)"/>
+  <ellipse cx="600" cy="150" rx="520" ry="120" fill="url(#halo)" class="halo"/>
+  <path d="M300 210 A 300 300 0 0 1 900 210" fill="none" stroke="url(#rainbow)" stroke-width="14" stroke-linecap="round" opacity="0.35" class="arc"/>
+  <rect x="180" y="70" width="14" height="14" rx="4" fill="#EF4444" class="confetti c1" transform="rotate(18 187 77)"/>
+  <circle cx="280" cy="150" r="7" fill="#F59E0B" class="confetti c2"/>
+  <rect x="360" y="50" width="12" height="12" rx="3" fill="#22C55E" class="confetti c3" transform="rotate(-20 366 56)"/>
+  <circle cx="820" cy="70" r="7" fill="#3B82F6" class="confetti c4"/>
+  <rect x="940" y="140" width="14" height="14" rx="4" fill="#A855F7" class="confetti c5" transform="rotate(24 947 147)"/>
+  <circle cx="1040" cy="60" r="6" fill="#EC4899" class="confetti c6"/>
+  <rect x="130" y="200" width="10" height="10" rx="3" fill="#3B82F6" class="confetti c4" transform="rotate(30 135 205)"/>
+  <rect x="1070" y="210" width="12" height="12" rx="3" fill="#22C55E" class="confetti c2" transform="rotate(-15 1076 216)"/>
+  <text x="600" y="92" class="eyebrow">HELLO, FRIEND</text>
+  <text x="600" y="162" class="name">Your Name</text>
+  <text x="600" y="196" class="tagline">Making the web a little more fun.</text>
+  <text x="600" y="224" class="note">Student · Developer · Idea Machine</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="90" viewBox="0 0 1200 90" role="img" aria-labelledby="title desc">
+  <title id="title">Midnight Galaxy footer</title>
+  <desc id="desc">A starry animated shooting-star footer with a glowing message.</desc>
+  <defs>
+    <linearGradient id="shoot" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F472B6" stop-opacity="0"/>
+      <stop offset="0.7" stop-color="#C4B5FD"/>
+      <stop offset="1" stop-color="#F5F3FF"/>
+    </linearGradient>
+    <style>
+      .star { animation:twinkle 3.6s ease-in-out infinite; transform-box:fill-box; transform-origin:center; }
+      .s2 { animation-delay:1.2s; }
+      .s3 { animation-delay:2.1s; }
+      .shoot { animation:shoot 5s ease-in-out infinite; }
+      .label { fill:#DDD6FE; font-family:'Segoe UI',Helvetica,Arial,sans-serif; font-size:13px; letter-spacing:2px; text-anchor:middle; animation:fadeIn 1s ease-out .8s both; }
+      @keyframes twinkle { 0%,100% { opacity:.3; transform:scale(.8); } 50% { opacity:1; transform:scale(1.4); } }
+      @keyframes shoot { 0% { transform:translate(-260px,0); opacity:0; } 15% { opacity:1; } 55% { transform:translate(560px,26px); opacity:0; } 100% { opacity:0; } }
+      @keyframes fadeIn { 0% { opacity:0; } 100% { opacity:1; } }
+      @media (prefers-reduced-motion: reduce) { * { animation:none !important; } }
+    </style>
+  </defs>
+  <rect width="1200" height="90" fill="#05030F"/>
+  <circle cx="180" cy="24" r="1.6" fill="#F5F3FF" class="star"/>
+  <circle cx="360" cy="66" r="2" fill="#C4B5FD" class="star s2"/>
+  <circle cx="620" cy="20" r="1.6" fill="#F9A8D4" class="star s3"/>
+  <circle cx="880" cy="70" r="2" fill="#DDD6FE" class="star"/>
+  <circle cx="1080" cy="30" r="1.6" fill="#A5B4FC" class="star s2"/>
+  <path d="M300 30 L 420 40" stroke="url(#shoot)" stroke-width="2" stroke-linecap="round" class="shoot"/>
+  <text x="600" y="70" class="label">THE UNIVERSE IS MADE OF STORIES</text>
+</svg>

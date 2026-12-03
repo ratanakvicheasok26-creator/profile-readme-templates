@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200" role="img" aria-labelledby="title desc">
+  <title id="title">Ocean Deep hero snippet</title>
+  <desc id="desc">A compact deep-ocean banner with light rays, bubbles, waves, and a glowing name.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0A2A3E"/>
+      <stop offset="1" stop-color="#04121F"/>
+    </linearGradient>
+    <linearGradient id="nameFill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#E0F2FE"/>
+      <stop offset="0.55" stop-color="#5EEAD4"/>
+      <stop offset="1" stop-color="#38BDF8"/>
+      <animate attributeName="x1" values="0;1;0" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1;0;1" dur="9s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="ray" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5EEAD4" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#5EEAD4" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .rays { animation:sway 12s ease-in-out infinite; transform-box:fill-box; transform-origin:top center; }
+      .b1 { animation:rise 6s ease-in infinite; transform-box:fill-box; }
+      .b2 { animation:rise 8s ease-in 2s infinite; transform-box:fill-box; }
+      .b3 { animation:rise 7s ease-in 4s infinite; transform-box:fill-box; }
+      .waves { animation:waveShift 9s ease-in-out infinite; transform-box:fill-box; transform-origin:center; }
+      .eyebrow { fill:#5EEAD4; font-family:'Segoe UI',Helvetica,Arial,sans-serif; font-size:12px; font-weight:700; letter-spacing:5px; text-anchor:middle; animation:fadeUp .7s ease-out .1s both; }
+      .name { fill:url(#nameFill); font-family:'Segoe UI',Helvetica,Arial,sans-serif; font-size:56px; font-weight:800; letter-spacing:-1px; text-anchor:middle; filter:url(#glow); animation:fadeUp .9s cubic-bezier(.2,.7,.2,1) .2s both; }
+      .tagline { fill:#BAE6FD; font-family:'Segoe UI',Helvetica,Arial,sans-serif; font-size:17px; text-anchor:middle; animation:fadeUp .9s ease-out .45s both; }
+      @keyframes fadeUp { 0% { opacity:0; transform:translateY(14px); } 100% { opacity:1; transform:translateY(0); } }
+      @keyframes sway { 0%,100% { transform:skewX(-4deg); opacity:.75; } 50% { transform:skewX(4deg); opacity:1; } }
+      @keyframes rise { 0% { transform:translateY(20px); opacity:0; } 20% { opacity:1; } 100% { transform:translateY(-160px); opacity:0; } }
+      @keyframes waveShift { 0%,100% { transform:translateX(0); } 50% { transform:translateX(-24px); } }
+      @media (prefers-reduced-motion: reduce) { * { animation:none !important; } }
+    </style>
+  </defs>
+  <rect width="1200" height="200" fill="url(#bg)"/>
+  <g class="rays">
+    <polygon points="360,0 460,0 320,200 160,200" fill="url(#ray)"/>
+    <polygon points="620,0 690,0 640,200 500,200" fill="url(#ray)"/>
+    <polygon points="860,0 930,0 1040,200 880,200" fill="url(#ray)"/>
+  </g>
+  <circle cx="220" cy="170" r="4" fill="#5EEAD4" fill-opacity="0.6" class="b1"/>
+  <circle cx="960" cy="180" r="3" fill="#7DD3FC" fill-opacity="0.6" class="b2"/>
+  <circle cx="1060" cy="150" r="5" fill="#5EEAD4" fill-opacity="0.35" class="b3"/>
+  <text x="600" y="52" class="eyebrow">INTO THE DEEP</text>
+  <text x="600" y="112" class="name">Your Name</text>
+  <text x="600" y="144" class="tagline">Student · Developer · Explorer</text>
+  <g class="waves">
+    <path d="M-40 180 C 180 156, 320 194, 520 180 S 900 154, 1240 184 V200 H-40 Z" fill="#0E7490" fill-opacity="0.7"/>
+    <path d="M-40 192 C 220 170, 400 198, 640 192 S 1000 172, 1240 194 V200 H-40 Z" fill="#04121F"/>
+  </g>
+</svg>

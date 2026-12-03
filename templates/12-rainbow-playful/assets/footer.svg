@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="90" viewBox="0 0 1200 90" role="img" aria-labelledby="title desc">
+  <title id="title">Rainbow Playful footer</title>
+  <desc id="desc">A bright animated rainbow line with bouncing confetti and a playful sign-off.</desc>
+  <defs>
+    <linearGradient id="rainbow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#EF4444"/>
+      <stop offset="0.25" stop-color="#F59E0B"/>
+      <stop offset="0.5" stop-color="#22C55E"/>
+      <stop offset="0.75" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#A855F7"/>
+      <animate attributeName="x1" values="0;1;0" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1;0;1" dur="6s" repeatCount="indefinite"/>
+    </linearGradient>
+    <style>
+      .line { fill:none; stroke:url(#rainbow); stroke-width:4; stroke-linecap:round; stroke-dasharray:1200; animation:draw 2.4s ease-out both; }
+      .dot { animation:bounce 2s ease-in-out infinite; transform-box:fill-box; transform-origin:center; }
+      .d2 { animation-delay:.3s; }
+      .d3 { animation-delay:.6s; }
+      .label { fill:#44403C; font-family:'Segoe UI',Helvetica,Arial,sans-serif; font-size:13px; font-weight:700; letter-spacing:2px; text-anchor:middle; animation:fadeIn 1s ease-out .8s both; }
+      @keyframes draw { 0% { stroke-dashoffset:1200; } 100% { stroke-dashoffset:0; } }
+      @keyframes bounce { 0%,100% { transform:translateY(0); } 50% { transform:translateY(-6px); } }
+      @keyframes fadeIn { 0% { opacity:0; } 100% { opacity:1; } }
+      @media (prefers-reduced-motion: reduce) { * { animation:none !important; } }
+    </style>
+  </defs>
+  <rect width="1200" height="90" fill="#FFFDF5"/>
+  <path d="M0 44 C 200 16, 400 70, 600 44 S 1000 16, 1200 44" class="line"/>
+  <circle cx="520" cy="44" r="6" fill="#EF4444" class="dot"/>
+  <circle cx="600" cy="44" r="6" fill="#22C55E" class="dot d2"/>
+  <circle cx="680" cy="44" r="6" fill="#3B82F6" class="dot d3"/>
+  <text x="600" y="76" class="label">LET'S MAKE SOMETHING FUN</text>
+</svg>

@@ -69,6 +69,16 @@ You can also update the badge colors in `README.md` by changing the hex values i
 | Neon purple | `#A78BFA` |
 | Neon pink | `#F472B6` |
 | Terminal green | `#3FB950` |
+| Sunset orange | `#FB923C` |
+| Sunset yellow | `#FACC15` |
+| Ocean mint | `#5EEAD4` |
+| Sakura rose | `#DB2777` |
+| Galaxy lavender | `#C4B5FD` |
+| Rainbow red | `#EF4444` |
+| Editorial ink | `#111111` |
+| Editorial paper | `#F5F3EE` |
+| Forest emerald | `#34D399` |
+| Arcade yellow | `#FDE047` |
 
 ## Add or remove sections
 

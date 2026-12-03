@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+  <title id="title">Pixel Arcade profile hero</title>
+  <desc id="desc">An eight-bit arcade banner with pixel hearts, a space sprite, a score HUD, and blocky text.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0B0B1A"/>
+      <stop offset="1" stop-color="#14142B"/>
+    </linearGradient>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#FFFFFF" fill-opacity="0.03"/>
+    </pattern>
+    <style>
+      .hud { fill:#4ADE80; font-family:Consolas,'Courier New',monospace; font-size:14px; font-weight:700; letter-spacing:2px; }
+      .score { fill:#FDE047; font-family:Consolas,'Courier New',monospace; font-size:12px; font-weight:700; letter-spacing:2px; }
+      .name { fill:#FDE047; font-family:Consolas,'Courier New',monospace; font-size:64px; font-weight:900; letter-spacing:8px; text-anchor:middle; opacity:1; animation:fadeUp .8s steps(6) .2s both, flicker 6s steps(1) 2s infinite; }
+      .tagline { fill:#22D3EE; font-family:Consolas,'Courier New',monospace; font-size:18px; font-weight:700; letter-spacing:4px; text-anchor:middle; opacity:1; animation:fadeUp .8s steps(6) .5s both; }
+      .press { fill:#F472B6; font-family:Consolas,'Courier New',monospace; font-size:13px; font-weight:700; letter-spacing:3px; text-anchor:middle; animation:blink 1.6s steps(2) infinite; }
+      .sprite { animation:bob 2.4s steps(2) infinite; transform-box:fill-box; transform-origin:center; }
+      .heart { animation:pulse 1.8s steps(2) infinite; transform-box:fill-box; transform-origin:center; }
+      .h2 { animation-delay:.3s; }
+      .h3 { animation-delay:.6s; }
+      .border { fill:none; stroke:#4ADE80; stroke-width:4; }
+      .coin { animation:spinCoin 2.4s steps(4) infinite; transform-box:fill-box; transform-origin:center; }
+      @keyframes fadeUp { 0% { opacity:0; transform:translateY(16px); } 100% { opacity:1; transform:translateY(0); } }
+      @keyframes flicker { 0%,18%,22%,60%,64%,100% { opacity:1; } 20%,62% { opacity:.6; } }
+      @keyframes blink { 0%,49% { opacity:1; } 50%,100% { opacity:0; } }
+      @keyframes bob { 0%,100% { transform:translateY(0); } 50% { transform:translateY(-8px); } }
+      @keyframes pulse { 0%,100% { transform:scale(1); opacity:.7; } 50% { transform:scale(1.15); opacity:1; } }
+      @keyframes spinCoin { 0%,100% { transform:scaleX(1); } 50% { transform:scaleX(.2); } }
+      @media (prefers-reduced-motion: reduce) { * { animation:none !important; } }
+    </style>
+  </defs>
+  <rect width="1200" height="280" fill="url(#bg)"/>
+  <rect width="1200" height="280" fill="url(#scan)"/>
+  <rect x="24" y="20" width="1152" height="240" class="border"/>
+  <rect x="24" y="20" width="16" height="16" fill="#4ADE80"/>
+  <rect x="1160" y="20" width="16" height="16" fill="#4ADE80"/>
+  <rect x="24" y="244" width="16" height="16" fill="#4ADE80"/>
+  <rect x="1160" y="244" width="16" height="16" fill="#4ADE80"/>
+  <text x="56" y="52" class="hud">1UP</text>
+  <text x="56" y="70" class="score">000000</text>
+  <text x="1144" y="52" class="hud" text-anchor="end">HIGH SCORE</text>
+  <text x="1144" y="70" class="score" text-anchor="end">999999</text>
+  <g transform="translate(1040,108)" class="sprite">
+    <rect x="16" y="0" width="8" height="8" fill="#22D3EE"/>
+    <rect x="40" y="0" width="8" height="8" fill="#22D3EE"/>
+    <rect x="8" y="8" width="48" height="8" fill="#22D3EE"/>
+    <rect x="0" y="16" width="64" height="8" fill="#22D3EE"/>
+    <rect x="8" y="24" width="12" height="8" fill="#F472B6"/>
+    <rect x="44" y="24" width="12" height="8" fill="#F472B6"/>
+    <rect x="8" y="32" width="48" height="8" fill="#22D3EE"/>
+    <rect x="0" y="40" width="8" height="8" fill="#22D3EE"/>
+    <rect x="56" y="40" width="8" height="8" fill="#22D3EE"/>
+    <rect x="8" y="48" width="8" height="8" fill="#22D3EE"/>
+    <rect x="48" y="48" width="8" height="8" fill="#22D3EE"/>
+  </g>
+  <text x="600" y="126" class="name">YOUR NAME</text>
+  <text x="600" y="164" class="tagline">STUDENT DEVELOPER</text>
+  <g transform="translate(532,192)">
+    <rect x="0" y="0" width="8" height="8" fill="#F472B6" class="heart"/>
+    <rect x="24" y="0" width="8" height="8" fill="#F472B6" class="heart"/>
+    <rect x="8" y="8" width="24" height="8" fill="#F472B6" class="heart"/>
+    <rect x="8" y="16" width="24" height="8" fill="#F472B6" class="heart"/>
+    <rect x="16" y="24" width="8" height="8" fill="#F472B6" class="heart"/>
+    <rect x="56" y="0" width="8" height="8" fill="#F472B6" class="heart h2"/>
+    <rect x="80" y="0" width="8" height="8" fill="#F472B6" class="heart h2"/>
+    <rect x="64" y="8" width="24" height="8" fill="#F472B6" class="heart h2"/>
+    <rect x="64" y="16" width="24" height="8" fill="#F472B6" class="heart h2"/>
+    <rect x="72" y="24" width="8" height="8" fill="#F472B6" class="heart h2"/>
+    <rect x="112" y="0" width="8" height="8" fill="#F472B6" class="heart h3"/>
+    <rect x="136" y="0" width="8" height="8" fill="#F472B6" class="heart h3"/>
+    <rect x="120" y="8" width="24" height="8" fill="#F472B6" class="heart h3"/>
+    <rect x="120" y="16" width="24" height="8" fill="#F472B6" class="heart h3"/>
+    <rect x="128" y="24" width="8" height="8" fill="#F472B6" class="heart h3"/>
+  </g>
+  <rect x="300" y="196" width="14" height="14" rx="7" fill="#FDE047" class="coin"/>
+  <text x="600" y="248" class="press">PRESS START TO COLLABORATE</text>
+</svg>

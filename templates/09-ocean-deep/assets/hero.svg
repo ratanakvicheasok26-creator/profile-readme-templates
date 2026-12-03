@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+  <title id="title">Ocean Deep profile hero</title>
+  <desc id="desc">A deep ocean banner with light rays, rising bubbles, waves, and a glowing name.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0A2A3E"/>
+      <stop offset="0.55" stop-color="#062033"/>
+      <stop offset="1" stop-color="#04121F"/>
+    </linearGradient>
+    <linearGradient id="nameFill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#E0F2FE"/>
+      <stop offset="0.55" stop-color="#5EEAD4"/>
+      <stop offset="1" stop-color="#38BDF8"/>
+      <animate attributeName="x1" values="0;1;0" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1;0;1" dur="9s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="ray" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5EEAD4" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#5EEAD4" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0E7490" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#155E75" stop-opacity="0.9"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .rays { animation:sway 12s ease-in-out infinite; transform-box:fill-box; transform-origin:top center; }
+      .b1 { animation:rise 7s ease-in infinite; transform-box:fill-box; }
+      .b2 { animation:rise 9s ease-in 2s infinite; transform-box:fill-box; }
+      .b3 { animation:rise 8s ease-in 4s infinite; transform-box:fill-box; }
+      .b4 { animation:rise 11s ease-in 1s infinite; transform-box:fill-box; }
+      .waves { animation:waveShift 9s ease-in-out infinite; transform-box:fill-box; transform-origin:center; }
+      .eyebrow { fill:#5EEAD4; font-family:'Segoe UI',Helvetica,Arial,sans-serif; font-size:13px; font-weight:700; letter-spacing:5px; text-anchor:middle; opacity:1; animation:fadeUp .8s ease-out .1s both; }
+      .name { fill:url(#nameFill); font-family:'Segoe UI',Helvetica,Arial,sans-serif; font-size:68px; font-weight:800; letter-spacing:-1px; text-anchor:middle; filter:url(#glow); opacity:1; animation:fadeUp .9s cubic-bezier(.2,.7,.2,1) .25s both; }
+      .tagline { fill:#BAE6FD; font-family:'Segoe UI',Helvetica,Arial,sans-serif; font-size:20px; text-anchor:middle; opacity:1; animation:fadeUp .9s ease-out .5s both; }
+      .note { fill:#7DD3FC; font-family:'Segoe UI',Helvetica,Arial,sans-serif; font-size:13px; letter-spacing:1px; text-anchor:middle; opacity:1; animation:fadeUp .9s ease-out .7s both; }
+      @keyframes fadeUp { 0% { opacity:0; transform:translateY(18px); } 100% { opacity:1; transform:translateY(0); } }
+      @keyframes sway { 0%,100% { transform:skewX(-4deg); opacity:.75; } 50% { transform:skewX(4deg); opacity:1; } }
+      @keyframes rise { 0% { transform:translateY(40px); opacity:0; } 20% { opacity:1; } 100% { transform:translateY(-220px); opacity:0; } }
+      @keyframes waveShift { 0%,100% { transform:translateX(0); } 50% { transform:translateX(-30px); } }
+      @media (prefers-reduced-motion: reduce) { * { animation:none !important; } }
+    </style>
+  </defs>
+  <rect width="1200" height="280" fill="url(#bg)"/>
+  <g class="rays">
+    <polygon points="360,0 470,0 300,280 130,280" fill="url(#ray)"/>
+    <polygon points="620,0 700,0 640,280 480,280" fill="url(#ray)"/>
+    <polygon points="860,0 940,0 1080,280 900,280" fill="url(#ray)"/>
+  </g>
+  <circle cx="200" cy="240" r="5" fill="#5EEAD4" fill-opacity="0.5" class="b1"/>
+  <circle cx="980" cy="250" r="4" fill="#7DD3FC" fill-opacity="0.6" class="b2"/>
+  <circle cx="1060" cy="210" r="6" fill="#5EEAD4" fill-opacity="0.35" class="b3"/>
+  <circle cx="140" cy="200" r="3" fill="#BAE6FD" fill-opacity="0.6" class="b4"/>
+  <text x="600" y="78" class="eyebrow">INTO THE DEEP</text>
+  <text x="600" y="148" class="name">Your Name</text>
+  <text x="600" y="182" class="tagline">Exploring ideas one wave at a time.</text>
+  <text x="600" y="208" class="note">Student · Developer · Explorer</text>
+  <g class="waves">
+    <path d="M-40 250 C 180 218, 320 262, 520 250 S 900 220, 1240 252 V280 H-40 Z" fill="url(#wave)"/>
+    <path d="M-40 266 C 220 242, 400 278, 640 266 S 1000 244, 1240 268 V280 H-40 Z" fill="#04121F" fill-opacity="0.85"/>
+  </g>
+</svg>

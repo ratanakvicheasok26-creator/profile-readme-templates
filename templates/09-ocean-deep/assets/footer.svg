@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="90" viewBox="0 0 1200 90" role="img" aria-labelledby="title desc">
+  <title id="title">Ocean Deep footer</title>
+  <desc id="desc">An animated ocean wave line with rising bubbles and a friendly sign-off.</desc>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#5EEAD4" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .line { fill:none; stroke:url(#g); stroke-width:2; stroke-dasharray:1200; animation:draw 2.4s ease-out both; }
+      .b1 { animation:rise 6s ease-in infinite; transform-box:fill-box; }
+      .b2 { animation:rise 8s ease-in 1.5s infinite; transform-box:fill-box; }
+      .b3 { animation:rise 7s ease-in 3s infinite; transform-box:fill-box; }
+      .label { fill:#BAE6FD; font-family:'Segoe UI',Helvetica,Arial,sans-serif; font-size:13px; letter-spacing:2px; text-anchor:middle; animation:fadeIn 1s ease-out .8s both; }
+      @keyframes draw { 0% { stroke-dashoffset:1200; } 100% { stroke-dashoffset:0; } }
+      @keyframes rise { 0% { transform:translateY(20px); opacity:0; } 25% { opacity:1; } 100% { transform:translateY(-60px); opacity:0; } }
+      @keyframes fadeIn { 0% { opacity:0; } 100% { opacity:1; } }
+      @media (prefers-reduced-motion: reduce) { * { animation:none !important; } }
+    </style>
+  </defs>
+  <rect width="1200" height="90" fill="#04121F"/>
+  <path d="M0 44 C 200 18, 360 66, 560 44 S 940 18, 1200 44" class="line"/>
+  <circle cx="420" cy="56" r="3" fill="#5EEAD4" class="b1"/>
+  <circle cx="620" cy="60" r="4" fill="#7DD3FC" class="b2"/>
+  <circle cx="800" cy="58" r="2.5" fill="#5EEAD4" class="b3"/>
+  <text x="600" y="76" class="label">SAILING TOWARD SOMETHING NEW</text>
+</svg>

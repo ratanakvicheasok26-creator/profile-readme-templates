@@ -9,8 +9,8 @@
 <p align="center"><strong>Copy a template. Replace the placeholders. Publish a profile that looks like you.</strong></p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/Templates-6-2A9D8F?style=for-the-badge" alt="6 templates"/>
-<img src="https://img.shields.io/badge/Hero%20snippets-6-E9C46A?style=for-the-badge" alt="6 hero snippets"/>
+<img src="https://img.shields.io/badge/Templates-16-2A9D8F?style=for-the-badge" alt="16 templates"/>
+<img src="https://img.shields.io/badge/Hero%20snippets-16-E9C46A?style=for-the-badge" alt="16 hero snippets"/>
 <img src="https://img.shields.io/badge/Made%20for-Students-2A5298?style=for-the-badge" alt="Made for students"/>
 </p>
 
@@ -29,8 +29,8 @@ Many students know they should set up a GitHub profile, but they are not sure wh
 
 This collection gives you:
 
-- **6 complete profile README templates** in different styles.
-- **6 drop-in animated hero banners** if you only want a small upgrade.
+- **16 complete profile README templates** in different styles.
+- **16 drop-in animated hero banners** if you only want a small upgrade.
 - **Animated SVG artwork** that works inside GitHub README images.
 - **Beginner-friendly setup steps** for creating the special profile repository.
 - **Clear placeholders** so you can personalize everything without guessing.
@@ -84,6 +84,76 @@ Bold hero, project table, and room to show your personality.<br/>
 <b>Difficulty:</b> Advanced
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="templates/07-light-minimal/"><img src="templates/07-light-minimal/assets/hero.svg" alt="Light Minimal preview" width="100%"/></a>
+<b>Light Minimal</b><br/>
+A clean light theme with calm blue accents and plenty of breathing room.<br/>
+<b>Difficulty:</b> Beginner
+</td>
+<td width="50%" valign="top">
+<a href="templates/08-sunset-warm/"><img src="templates/08-sunset-warm/assets/hero.svg" alt="Sunset Warm preview" width="100%"/></a>
+<b>Sunset Warm</b><br/>
+Warm gradients, a glowing sun, and a friendly golden-hour mood.<br/>
+<b>Difficulty:</b> Beginner
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="templates/09-ocean-deep/"><img src="templates/09-ocean-deep/assets/hero.svg" alt="Ocean Deep preview" width="100%"/></a>
+<b>Ocean Deep</b><br/>
+Waves, light rays, and rising bubbles for a calm, focused feel.<br/>
+<b>Difficulty:</b> Intermediate
+</td>
+<td width="50%" valign="top">
+<a href="templates/10-sakura-soft/"><img src="templates/10-sakura-soft/assets/hero.svg" alt="Sakura Soft preview" width="100%"/></a>
+<b>Sakura Soft</b><br/>
+Gentle pinks, drifting petals, and soft type for a personal touch.<br/>
+<b>Difficulty:</b> Beginner
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="templates/11-midnight-galaxy/"><img src="templates/11-midnight-galaxy/assets/hero.svg" alt="Midnight Galaxy preview" width="100%"/></a>
+<b>Midnight Galaxy</b><br/>
+Nebula, twinkling stars, and a ringed planet for space fans.<br/>
+<b>Difficulty:</b> Intermediate
+</td>
+<td width="50%" valign="top">
+<a href="templates/12-rainbow-playful/"><img src="templates/12-rainbow-playful/assets/hero.svg" alt="Rainbow Playful preview" width="100%"/></a>
+<b>Rainbow Playful</b><br/>
+Bright colors, confetti, and a bold name for a fun personality.<br/>
+<b>Difficulty:</b> Beginner
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="templates/13-editorial-mono/"><img src="templates/13-editorial-mono/assets/hero.svg" alt="Editorial Mono preview" width="100%"/></a>
+<b>Editorial Mono</b><br/>
+A monochrome magazine layout with serif type and thin rules.<br/>
+<b>Difficulty:</b> Intermediate
+</td>
+<td width="50%" valign="top">
+<a href="templates/14-synthwave-sunset/"><img src="templates/14-synthwave-sunset/assets/hero.svg" alt="Synthwave Sunset preview" width="100%"/></a>
+<b>Synthwave Sunset</b><br/>
+Neon sun, perspective grid, and chrome text for retro-future fans.<br/>
+<b>Difficulty:</b> Advanced
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="templates/15-forest-nature/"><img src="templates/15-forest-nature/assets/hero.svg" alt="Forest Nature preview" width="100%"/></a>
+<b>Forest Nature</b><br/>
+Layered trees, fireflies, and earthy greens for a calm natural vibe.<br/>
+<b>Difficulty:</b> Beginner
+</td>
+<td width="50%" valign="top">
+<a href="templates/16-pixel-arcade/"><img src="templates/16-pixel-arcade/assets/hero.svg" alt="Pixel Arcade preview" width="100%"/></a>
+<b>Pixel Arcade</b><br/>
+Eight-bit HUD, pixel hearts, and arcade text for game lovers.<br/>
+<b>Difficulty:</b> Intermediate
+</td>
+</tr>
 </table>
 
 <br>
@@ -91,11 +161,19 @@ Bold hero, project table, and room to show your personality.<br/>
 ## Which one should I choose?
 
 - **This is my first profile:** Clean Student Starter.
-- **I want clean and professional:** GitHub Dark Minimal.
+- **I want clean and professional:** GitHub Dark Minimal or Light Minimal.
 - **I want something bold:** Neon Cyberpunk.
 - **I like terminals and code:** Terminal Retro.
-- **I care about design:** Gradient Glass.
+- **I care about design:** Gradient Glass or Editorial Mono.
 - **I want to show projects:** Creative Portfolio.
+- **I want a warm, friendly look:** Sunset Warm.
+- **I like the ocean:** Ocean Deep.
+- **I like soft pink and calm vibes:** Sakura Soft.
+- **I like space:** Midnight Galaxy.
+- **I want colorful and fun:** Rainbow Playful.
+- **I love the 80s:** Synthwave Sunset.
+- **I want calm nature:** Forest Nature.
+- **I love games:** Pixel Arcade.
 - **I only want a banner:** use a [hero snippet](snippets/README.md).
 
 <br>
@@ -133,7 +211,7 @@ Stats previews use the real demo account `octocat` so they never show an error. 
 
 ## Hero-only snippets
 
-Want to keep your current README and only upgrade the banner? The [snippets library](snippets/README.md) has six animated banners you can copy or hotlink.
+Want to keep your current README and only upgrade the banner? The [snippets library](snippets/README.md) has 16 animated banners you can copy or hotlink.
 
 <br>
 

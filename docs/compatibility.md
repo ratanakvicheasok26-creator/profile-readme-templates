@@ -36,7 +36,9 @@ That is why:
 
 ## Dark and light themes
 
-These templates are dark-first. They are designed to look best on GitHub dark mode.
+Most templates are dark-first. They are designed to look best on GitHub dark mode.
+
+A few templates are light-first: Light Minimal, Sakura Soft, Rainbow Playful, and Editorial Mono. They use light banner backgrounds and look best on GitHub light mode. Like all SVGs, they still render as images on either theme.
 
 On GitHub light mode, the dark banners still render as dark images, but the surrounding Markdown text uses GitHub's theme colors. That is normal.
 
@@ -49,7 +51,7 @@ If you want true light and dark variants, create two SVG files and use:
 </picture>
 ```
 
-This collection currently ships dark-first assets to keep setup simple.
+This collection ships mostly dark-first assets to keep setup simple, plus a small set of light-first templates.
 
 ## Relative paths versus raw URLs
 

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="90" viewBox="0 0 1200 90" role="img" aria-labelledby="title desc">
+  <title id="title">Light Minimal footer</title>
+  <desc id="desc">A thin animated blue line with a small dot and a thank-you message on a light background.</desc>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2A5298" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#2A5298"/>
+      <stop offset="1" stop-color="#2A9D8F" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .line { fill:none; stroke:url(#g); stroke-width:2; stroke-dasharray:1200; opacity:1; animation:draw 2.4s ease-out both; }
+      .dot { animation:pulse 2.6s ease-in-out infinite; transform-box:fill-box; transform-origin:center; }
+      .label { fill:#57606A; font-family:'Segoe UI',Helvetica,Arial,sans-serif; font-size:13px; letter-spacing:2px; text-anchor:middle; opacity:1; animation:fadeIn 1s ease-out .8s both; }
+      @keyframes draw { 0% { stroke-dashoffset:1200; } 100% { stroke-dashoffset:0; } }
+      @keyframes pulse { 0%,100% { opacity:.5; transform:scale(1); } 50% { opacity:1; transform:scale(1.6); } }
+      @keyframes fadeIn { 0% { opacity:0; } 100% { opacity:1; } }
+      @media (prefers-reduced-motion: reduce) { * { animation:none !important; } }
+    </style>
+  </defs>
+  <rect width="1200" height="90" fill="#F6F8FA"/>
+  <path d="M0 42H1200" class="line"/>
+  <circle cx="600" cy="42" r="4" fill="#2A5298" class="dot"/>
+  <text x="600" y="72" class="label">THANKS FOR STOPPING BY</text>
+</svg>

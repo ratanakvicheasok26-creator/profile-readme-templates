@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+  <title id="title">Sakura Soft profile hero</title>
+  <desc id="desc">A soft pink banner with drifting cherry blossom petals, a branch, and elegant text.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF1F2"/>
+      <stop offset="0.5" stop-color="#FCE7F3"/>
+      <stop offset="1" stop-color="#FFF1F2"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#DB2777"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#F9A8D4" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#F9A8D4" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .petal { transform-box:fill-box; transform-origin:center; }
+      .p1 { animation:fall 9s linear infinite; }
+      .p2 { animation:fall 12s linear 2s infinite; }
+      .p3 { animation:fall 10s linear 4s infinite; }
+      .p4 { animation:fall 14s linear 1s infinite; }
+      .p5 { animation:fall 11s linear 5s infinite; }
+      .p6 { animation:fall 13s linear 3s infinite; }
+      .halo { animation:breathe 7s ease-in-out infinite; transform-box:fill-box; transform-origin:center; }
+      .branch { animation:sway 8s ease-in-out infinite; transform-box:fill-box; transform-origin:right top; }
+      .eyebrow { fill:#9F1239; font-family:'Segoe UI',Helvetica,Arial,sans-serif; font-size:13px; font-weight:700; letter-spacing:5px; text-anchor:middle; opacity:1; animation:fadeUp .8s ease-out .1s both; }
+      .name { fill:#881337; font-family:'Segoe UI',Helvetica,Arial,sans-serif; font-size:66px; font-weight:800; letter-spacing:-1px; text-anchor:middle; opacity:1; animation:fadeUp .9s cubic-bezier(.2,.7,.2,1) .25s both; }
+      .tagline { fill:#9F1239; font-family:'Segoe UI',Helvetica,Arial,sans-serif; font-size:20px; text-anchor:middle; opacity:1; animation:fadeUp .9s ease-out .5s both; }
+      .note { fill:#B4536A; font-family:'Segoe UI',Helvetica,Arial,sans-serif; font-size:13px; letter-spacing:1px; text-anchor:middle; opacity:1; animation:fadeUp .9s ease-out .7s both; }
+      .accent-line { transform-box:fill-box; transform-origin:left center; animation:grow .9s cubic-bezier(.2,.7,.2,1) .4s both; }
+      @keyframes fadeUp { 0% { opacity:0; transform:translateY(16px); } 100% { opacity:1; transform:translateY(0); } }
+      @keyframes grow { 0% { transform:scaleX(0); } 100% { transform:scaleX(1); } }
+      @keyframes fall { 0% { transform:translate(0,-40px) rotate(0deg); opacity:0; } 10% { opacity:1; } 90% { opacity:1; } 100% { transform:translate(-80px,320px) rotate(240deg); opacity:0; } }
+      @keyframes sway { 0%,100% { transform:rotate(0deg); } 50% { transform:rotate(3deg); } }
+      @keyframes breathe { 0%,100% { opacity:.6; transform:scale(1); } 50% { opacity:1; transform:scale(1.06); } }
+      @media (prefers-reduced-motion: reduce) { * { animation:none !important; } }
+    </style>
+  </defs>
+  <rect width="1200" height="280" fill="url(#bg)"/>
+  <ellipse cx="600" cy="140" rx="520" ry="130" fill="url(#halo)" class="halo"/>
+  <g class="branch">
+    <path d="M1200 30 C 1060 60, 980 96, 900 130" fill="none" stroke="#9F1239" stroke-opacity="0.35" stroke-width="3"/>
+    <path d="M1010 80 C 980 96, 960 110, 950 128" fill="none" stroke="#9F1239" stroke-opacity="0.3" stroke-width="2"/>
+    <circle cx="1030" cy="66" r="7" fill="#F9A8D4"/>
+    <circle cx="1000" cy="84" r="6" fill="#FBCFE8"/>
+    <circle cx="960" cy="112" r="7" fill="#F9A8D4"/>
+    <circle cx="920" cy="128" r="5" fill="#FBCFE8"/>
+  </g>
+  <g class="petal p1"><ellipse cx="160" cy="60" rx="9" ry="5" fill="#F9A8D4" transform="rotate(-25 160 60)"/></g>
+  <g class="petal p2"><ellipse cx="360" cy="40" rx="8" ry="4.5" fill="#FBCFE8" transform="rotate(30 360 40)"/></g>
+  <g class="petal p3"><ellipse cx="740" cy="50" rx="9" ry="5" fill="#F9A8D4" transform="rotate(-35 740 50)"/></g>
+  <g class="petal p4"><ellipse cx="900" cy="80" rx="7" ry="4" fill="#FBCFE8" transform="rotate(20 900 80)"/></g>
+  <g class="petal p5"><ellipse cx="1080" cy="120" rx="8" ry="4.5" fill="#F9A8D4" transform="rotate(-15 1080 120)"/></g>
+  <g class="petal p6"><ellipse cx="520" cy="70" rx="7" ry="4" fill="#FBCFE8" transform="rotate(40 520 70)"/></g>
+  <text x="600" y="88" class="eyebrow">SOFT &amp; STEADY</text>
+  <text x="600" y="156" class="name">Your Name</text>
+  <rect x="500" y="176" width="200" height="3" rx="1.5" fill="url(#accent)" class="accent-line"/>
+  <text x="600" y="212" class="tagline">Growing one commit at a time.</text>
+  <text x="600" y="240" class="note">Student · Developer · Lifelong Learner</text>
+</svg>

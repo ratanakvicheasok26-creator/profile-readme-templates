@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="80" viewBox="0 0 1200 80" role="img" aria-labelledby="title desc">
+  <title id="title">Editorial Mono footer</title>
+  <desc id="desc">A minimal editorial footer with a thin animated rule, a red mark, and a closing line.</desc>
+  <defs>
+    <style>
+      .rule { fill:#111111; transform-box:fill-box; transform-origin:left center; animation:grow 1.4s cubic-bezier(.2,.7,.2,1) both; }
+      .r2 { animation-delay:.3s; }
+      .dot { animation:pulse 4s ease-in-out infinite; transform-box:fill-box; transform-origin:center; }
+      .label { fill:#333333; font-family:Georgia,'Times New Roman',serif; font-size:12px; letter-spacing:3px; text-transform:uppercase; text-anchor:middle; animation:fadeIn 1s ease-out .8s both; }
+      .note { fill:#6B6B6B; font-family:Georgia,'Times New Roman',serif; font-size:11px; font-style:italic; text-anchor:middle; animation:fadeIn 1s ease-out 1s both; }
+      @keyframes grow { 0% { transform:scaleX(0); } 100% { transform:scaleX(1); } }
+      @keyframes pulse { 0%,100% { opacity:.55; } 50% { opacity:1; } }
+      @keyframes fadeIn { 0% { opacity:0; } 100% { opacity:1; } }
+      @media (prefers-reduced-motion: reduce) { * { animation:none !important; } }
+    </style>
+  </defs>
+  <rect width="1200" height="80" fill="#F5F3EE"/>
+  <rect x="80" y="24" width="1040" height="1" class="rule"/>
+  <circle cx="600" cy="24" r="5" fill="#B91C1C" class="dot"/>
+  <text x="600" y="50" class="label">END OF PAGE</text>
+  <text x="600" y="68" class="note">Thanks for reading.</text>
+  <rect x="80" y="72" width="240" height="2" fill="#111111" class="rule r2"/>
+</svg>
