@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+  <title id="title">Gradient Glass profile hero</title>
+  <desc id="desc">A colorful glassmorphism banner with floating gradient blobs and a moving title gradient.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1020"/>
+      <stop offset="0.5" stop-color="#101425"/>
+      <stop offset="1" stop-color="#0B1020"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2A9D8F"/>
+      <stop offset="0.5" stop-color="#E9C46A"/>
+      <stop offset="1" stop-color="#A78BFA"/>
+      <animate attributeName="x1" values="0;1;0" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1;0;1" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="chip" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2A9D8F" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#A78BFA" stop-opacity="0.25"/>
+    </linearGradient>
+    <filter id="blur" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="55"/>
+    </filter>
+    <clipPath id="cardClip">
+      <rect x="150" y="40" width="900" height="200" rx="30"/>
+    </clipPath>
+    <style>
+      .blob1 { animation:float1 12s ease-in-out infinite; transform-box:fill-box; transform-origin:center; }
+      .blob2 { animation:float2 15s ease-in-out infinite; transform-box:fill-box; transform-origin:center; }
+      .blob3 { animation:float3 18s ease-in-out infinite; transform-box:fill-box; transform-origin:center; }
+      .card { animation:fadeUp 1s cubic-bezier(.2,.7,.2,1) .2s both; }
+      .eyebrow { fill:#C9D1D9; font-family:'Segoe UI',Helvetica,Arial,sans-serif; font-size:13px; font-weight:600; letter-spacing:4px; text-anchor:middle; opacity:.85; animation:fadeUp .8s ease-out .35s both; }
+      .title { fill:url(#titleGrad); font-family:'Segoe UI',Helvetica,Arial,sans-serif; font-size:66px; font-weight:800; letter-spacing:-1px; text-anchor:middle; animation:fadeUp .9s cubic-bezier(.2,.7,.2,1) .45s both; }
+      .tagline { fill:#C9D1D9; font-family:'Segoe UI',Helvetica,Arial,sans-serif; font-size:19px; text-anchor:middle; animation:fadeUp .9s ease-out .65s both; }
+      .chip-text { fill:#F0F6FC; font-family:'Segoe UI',Helvetica,Arial,sans-serif; font-size:12px; font-weight:600; letter-spacing:1px; text-anchor:middle; }
+      .chips { animation:fadeUp .9s ease-out .85s both; }
+      .sweep { animation:sweep 7s ease-in-out infinite; }
+      @keyframes fadeUp { 0% { opacity:0; transform:translateY(18px); } 100% { opacity:1; transform:translateY(0); } }
+      @keyframes float1 { 0%,100% { transform:translate(0,0) scale(1); } 50% { transform:translate(40px,-18px) scale(1.12); } }
+      @keyframes float2 { 0%,100% { transform:translate(0,0) scale(1); } 50% { transform:translate(-30px,24px) scale(1.08); } }
+      @keyframes float3 { 0%,100% { transform:translate(0,0) scale(1); } 50% { transform:translate(18px,20px) scale(1.16); } }
+      @keyframes sweep { 0%,55% { transform:translateX(-320px) skewX(-18deg); opacity:0; } 65% { opacity:1; } 100% { transform:translateX(980px) skewX(-18deg); opacity:0; } }
+      @media (prefers-reduced-motion: reduce) { * { animation:none !important; } }
+    </style>
+  </defs>
+  <rect width="1200" height="280" fill="url(#bg)"/>
+  <circle cx="230" cy="90" r="150" fill="#2A9D8F" fill-opacity="0.3" filter="url(#blur)" class="blob1"/>
+  <circle cx="980" cy="210" r="160" fill="#A78BFA" fill-opacity="0.28" filter="url(#blur)" class="blob2"/>
+  <circle cx="760" cy="30" r="110" fill="#E9C46A" fill-opacity="0.22" filter="url(#blur)" class="blob3"/>
+  <g class="card">
+    <rect x="150" y="40" width="900" height="200" rx="30" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.5"/>
+    <g clip-path="url(#cardClip)">
+      <rect class="sweep" x="-140" y="0" width="190" height="280" fill="url(#shine)"/>
+    </g>
+    <text x="600" y="94" class="eyebrow">CREATIVE DEVELOPER</text>
+    <text x="600" y="158" class="title">Your Name</text>
+    <text x="600" y="190" class="tagline">I design and build delightful digital experiences.</text>
+    <g class="chips">
+      <rect x="430" y="207" width="96" height="26" rx="13" fill="url(#chip)" stroke="#FFFFFF" stroke-opacity="0.14"/>
+      <text x="478" y="224" class="chip-text">UI / UX</text>
+      <rect x="538" y="207" width="110" height="26" rx="13" fill="url(#chip)" stroke="#FFFFFF" stroke-opacity="0.14"/>
+      <text x="593" y="224" class="chip-text">FRONTEND</text>
+      <rect x="660" y="207" width="96" height="26" rx="13" fill="url(#chip)" stroke="#FFFFFF" stroke-opacity="0.14"/>
+      <text x="708" y="224" class="chip-text">AI</text>
+    </g>
+  </g>
+</svg>

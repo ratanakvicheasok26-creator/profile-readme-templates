@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="80" viewBox="0 0 1200 80" role="img" aria-labelledby="title desc">
+  <title id="title">Terminal Retro footer</title>
+  <desc id="desc">A terminal prompt that types a thank-you message with a blinking cursor.</desc>
+  <defs>
+    <style>
+      .cmd { fill:#3FB950; font-family:Consolas,'Courier New',monospace; font-size:16px; font-weight:700; clip-path:inset(0 100% 0 0); animation:type 1.4s steps(32) .2s both; }
+      .cursor { animation:blink 1s steps(2) infinite; }
+      .meta { fill:#8B949E; font-family:Consolas,'Courier New',monospace; font-size:11px; letter-spacing:2px; text-anchor:middle; }
+      @keyframes type { 0% { clip-path:inset(0 100% 0 0); } 100% { clip-path:inset(0 0 0 0); } }
+      @keyframes blink { 0%,49% { opacity:1; } 50%,100% { opacity:0; } }
+      @media (prefers-reduced-motion: reduce) { * { animation:none !important; } }
+    </style>
+  </defs>
+  <rect width="1200" height="80" fill="#0D1117"/>
+  <text x="360" y="39" class="cmd">$ echo "thanks for visiting"</text>
+  <rect x="672" y="25" width="9" height="17" fill="#3FB950" class="cursor"/>
+  <text x="600" y="64" class="meta">// EOF</text>
+</svg>

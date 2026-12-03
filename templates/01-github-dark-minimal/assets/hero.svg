@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
+  <title id="title">GitHub Dark Minimal profile hero</title>
+  <desc id="desc">A dark minimal profile banner with an animated name, tagline, and accent line.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0D1117"/>
+      <stop offset="0.55" stop-color="#111827"/>
+      <stop offset="1" stop-color="#0D1117"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2A9D8F"/>
+      <stop offset="1" stop-color="#E9C46A"/>
+    </linearGradient>
+    <radialGradient id="orb" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#2A9D8F" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#2A9D8F" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#30363D" stroke-width="1" stroke-opacity="0.35"/>
+    </pattern>
+    <style>
+      .eyebrow { fill:#8B949E; font-family:'Segoe UI',Helvetica,Arial,sans-serif; font-size:14px; font-weight:600; letter-spacing:4px; text-anchor:middle; opacity:1; animation:fadeUp .8s ease-out .1s both; }
+      .name { fill:#F0F6FC; font-family:'Segoe UI',Helvetica,Arial,sans-serif; font-size:64px; font-weight:800; letter-spacing:-1px; text-anchor:middle; opacity:1; animation:fadeUp .9s cubic-bezier(.2,.7,.2,1) .25s both; }
+      .tagline { fill:#C9D1D9; font-family:'Segoe UI',Helvetica,Arial,sans-serif; font-size:22px; font-weight:400; text-anchor:middle; opacity:1; animation:fadeUp .9s ease-out .5s both; }
+      .note { fill:#8B949E; font-family:'Segoe UI',Helvetica,Arial,sans-serif; font-size:14px; letter-spacing:1px; text-anchor:middle; opacity:1; animation:fadeUp .9s ease-out .7s both; }
+      .accent-line { transform-box:fill-box; transform-origin:left center; animation:grow .9s cubic-bezier(.2,.7,.2,1) .4s both; }
+      .glow { animation:pulse 5s ease-in-out infinite; transform-box:fill-box; transform-origin:center; }
+      .grid { animation:drift 18s linear infinite; }
+      @keyframes fadeUp { 0% { opacity:0; transform:translateY(18px); } 100% { opacity:1; transform:translateY(0); } }
+      @keyframes grow { 0% { transform:scaleX(0); } 100% { transform:scaleX(1); } }
+      @keyframes pulse { 0%,100% { opacity:.55; transform:scale(1); } 50% { opacity:1; transform:scale(1.06); } }
+      @keyframes drift { 0% { transform:translate(0,0); } 100% { transform:translate(48px,48px); } }
+      @media (prefers-reduced-motion: reduce) { * { animation:none !important; } }
+    </style>
+  </defs>
+  <rect width="1200" height="260" fill="url(#bg)"/>
+  <rect width="1200" height="260" fill="url(#grid)" class="grid"/>
+  <ellipse cx="600" cy="130" rx="520" ry="130" fill="url(#orb)" class="glow"/>
+  <text x="600" y="82" class="eyebrow">HELLO, I'M</text>
+  <text x="600" y="150" class="name">Your Name</text>
+  <rect x="500" y="170" width="200" height="3" rx="1.5" fill="url(#accent)" class="accent-line"/>
+  <text x="600" y="207" class="tagline">Student · Developer · Creator</text>
+  <text x="600" y="235" class="note">Open to internships &amp; collaborations</text>
+</svg>

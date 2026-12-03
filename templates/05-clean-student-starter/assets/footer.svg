@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="80" viewBox="0 0 1200 80" role="img" aria-labelledby="title desc">
+  <title id="title">Clean Student Starter footer</title>
+  <desc id="desc">A soft animated wave with a friendly connect message.</desc>
+  <defs>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2A9D8F" stop-opacity="0.1"/>
+      <stop offset="0.5" stop-color="#2A9D8F" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#E9C46A" stop-opacity="0.15"/>
+    </linearGradient>
+    <style>
+      .wave { fill:none; stroke:url(#wave); stroke-width:2; stroke-dasharray:1200; opacity:1; animation:draw 2.6s ease-out both; }
+      .label { fill:#C9D1D9; font-family:'Segoe UI',Helvetica,Arial,sans-serif; font-size:13px; letter-spacing:1px; text-anchor:middle; opacity:1; animation:fadeIn 1s ease-out .9s both; }
+      .dot { animation:pulse 2.4s ease-in-out infinite; transform-box:fill-box; transform-origin:center; }
+      @keyframes draw { 0% { stroke-dashoffset:1200; } 100% { stroke-dashoffset:0; } }
+      @keyframes fadeIn { 0% { opacity:0; } 100% { opacity:1; } }
+      @keyframes pulse { 0%,100% { opacity:.4; transform:scale(1); } 50% { opacity:1; transform:scale(1.5); } }
+      @media (prefers-reduced-motion: reduce) { * { animation:none !important; } }
+    </style>
+  </defs>
+  <rect width="1200" height="80" fill="#0F1B2D"/>
+  <path d="M0 38 C 180 12, 320 62, 500 38 S 860 12, 1040 38 S 1180 52, 1200 38" class="wave"/>
+  <circle cx="600" cy="38" r="4" fill="#2A9D8F" class="dot"/>
+  <text x="600" y="66" class="label">LET'S CONNECT AND LEARN TOGETHER</text>
+</svg>

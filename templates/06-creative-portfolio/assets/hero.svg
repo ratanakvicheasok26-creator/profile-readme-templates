@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Creative Portfolio profile hero</title>
+  <desc id="desc">A bold creative banner with floating gradient shapes, a rotating ring, and project labels.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1020"/>
+      <stop offset="0.55" stop-color="#12122B"/>
+      <stop offset="1" stop-color="#0B1020"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F0F6FC"/>
+      <stop offset="0.55" stop-color="#E9C46A"/>
+      <stop offset="1" stop-color="#F472B6"/>
+      <animate attributeName="x1" values="0;1;0" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1;0;1" dur="9s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2A9D8F"/>
+      <stop offset="0.5" stop-color="#E9C46A"/>
+      <stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+    <linearGradient id="chip" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.03"/>
+    </linearGradient>
+    <filter id="blur" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="50"/>
+    </filter>
+    <style>
+      .blob1 { animation:float1 13s ease-in-out infinite; transform-box:fill-box; transform-origin:center; }
+      .blob2 { animation:float2 16s ease-in-out infinite; transform-box:fill-box; transform-origin:center; }
+      .blob3 { animation:float3 19s ease-in-out infinite; transform-box:fill-box; transform-origin:center; }
+      .eyebrow { fill:#2A9D8F; font-family:'Segoe UI',Helvetica,Arial,sans-serif; font-size:13px; font-weight:700; letter-spacing:4px; opacity:1; animation:fadeUp .8s ease-out .1s both; }
+      .name { fill:url(#titleGrad); font-family:'Segoe UI',Helvetica,Arial,sans-serif; font-size:72px; font-weight:800; letter-spacing:-2px; opacity:1; animation:fadeUp .9s cubic-bezier(.2,.7,.2,1) .25s both; }
+      .tagline { fill:#C9D1D9; font-family:'Segoe UI',Helvetica,Arial,sans-serif; font-size:20px; opacity:1; animation:fadeUp .9s ease-out .5s both; }
+      .chips { animation:fadeUp .9s ease-out .7s both; }
+      .chip-text { fill:#F0F6FC; font-family:'Segoe UI',Helvetica,Arial,sans-serif; font-size:11px; font-weight:700; letter-spacing:1px; text-anchor:middle; }
+      .ring { fill:none; stroke:url(#ring); stroke-width:3; stroke-dasharray:12 9; opacity:1; animation:spin 24s linear infinite, fadeIn 1s ease-out .3s both; transform-box:view-box; transform-origin:960px 150px; }
+      .ring-inner { fill:#FFFFFF; fill-opacity="0.06"; stroke:#FFFFFF; stroke-opacity="0.16"; animation:fadeIn 1s ease-out .5s both; }
+      .initials { fill:#F0F6FC; font-family:'Segoe UI',Helvetica,Arial,sans-serif; font-size:42px; font-weight:800; text-anchor:middle; animation:fadeIn 1s ease-out .8s both; }
+      .orbit { animation:pulse 3s ease-in-out infinite; transform-box:fill-box; transform-origin:center; }
+      .orbit2 { animation:pulse 3.8s ease-in-out .6s infinite; transform-box:fill-box; transform-origin:center; }
+      .orbit3 { animation:pulse 4.4s ease-in-out 1.2s infinite; transform-box:fill-box; transform-origin:center; }
+      .spark { animation:twinkle 4s ease-in-out infinite; transform-box:fill-box; transform-origin:center; }
+      @keyframes fadeUp { 0% { opacity:0; transform:translateY(18px); } 100% { opacity:1; transform:translateY(0); } }
+      @keyframes fadeIn { 0% { opacity:0; } 100% { opacity:1; } }
+      @keyframes float1 { 0%,100% { transform:translate(0,0) scale(1); } 50% { transform:translate(30px,-20px) scale(1.1); } }
+      @keyframes float2 { 0%,100% { transform:translate(0,0) scale(1); } 50% { transform:translate(-24px,26px) scale(1.08); } }
+      @keyframes float3 { 0%,100% { transform:translate(0,0) scale(1); } 50% { transform:translate(16px,18px) scale(1.14); } }
+      @keyframes spin { 0% { transform:rotate(0deg); } 100% { transform:rotate(360deg); } }
+      @keyframes pulse { 0%,100% { opacity:.4; transform:scale(1); } 50% { opacity:1; transform:scale(1.35); } }
+      @keyframes twinkle { 0%,100% { opacity:.25; transform:scale(.8); } 50% { opacity:1; transform:scale(1.2); } }
+      @media (prefers-reduced-motion: reduce) { * { animation:none !important; } }
+    </style>
+  </defs>
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <circle cx="170" cy="60" r="150" fill="#2A9D8F" fill-opacity="0.24" filter="url(#blur)" class="blob1"/>
+  <circle cx="1050" cy="250" r="170" fill="#A78BFA" fill-opacity="0.22" filter="url(#blur)" class="blob2"/>
+  <circle cx="880" cy="40" r="120" fill="#F472B6" fill-opacity="0.16" filter="url(#blur)" class="blob3"/>
+  <text x="90" y="78" class="eyebrow">CREATIVE DEVELOPER</text>
+  <text x="90" y="156" class="name">Your Name</text>
+  <text x="90" y="196" class="tagline">I turn ideas into playful, useful digital products.</text>
+  <g class="chips">
+    <rect x="90" y="220" width="86" height="28" rx="14" fill="url(#chip)" stroke="#FFFFFF" stroke-opacity="0.12"/>
+    <text x="133" y="238" class="chip-text">UI / UX</text>
+    <rect x="188" y="220" width="82" height="28" rx="14" fill="url(#chip)" stroke="#FFFFFF" stroke-opacity="0.12"/>
+    <text x="229" y="238" class="chip-text">CODE</text>
+    <rect x="282" y="220" width="70" height="28" rx="14" fill="url(#chip)" stroke="#FFFFFF" stroke-opacity="0.12"/>
+    <text x="317" y="238" class="chip-text">AI</text>
+  </g>
+  <circle cx="960" cy="150" r="78" class="ring"/>
+  <circle cx="960" cy="150" r="58" class="ring-inner"/>
+  <text x="960" y="165" class="initials">YN</text>
+  <circle cx="960" cy="62" r="6" fill="#2A9D8F" class="orbit"/>
+  <circle cx="1046" cy="186" r="5" fill="#E9C46A" class="orbit2"/>
+  <circle cx="874" cy="186" r="5" fill="#A78BFA" class="orbit3"/>
+  <path d="M760 60 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4z" fill="#E9C46A" class="spark"/>
+  <path d="M1110 70 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3z" fill="#2A9D8F" class="spark"/>
+</svg>

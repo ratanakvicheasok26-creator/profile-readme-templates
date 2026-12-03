@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="90" viewBox="0 0 1200 90" role="img" aria-labelledby="title desc">
+  <title id="title">Creative Portfolio footer</title>
+  <desc id="desc">A bold animated gradient divider with three pulsing dots and a call to connect.</desc>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2A9D8F"/>
+      <stop offset="0.5" stop-color="#E9C46A"/>
+      <stop offset="1" stop-color="#F472B6"/>
+      <animate attributeName="x1" values="0;1;0" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1;0;1" dur="6s" repeatCount="indefinite"/>
+    </linearGradient>
+    <style>
+      .line { fill:none; stroke:url(#g); stroke-width:3; stroke-dasharray:1200; opacity:1; animation:draw 2.4s ease-out both; }
+      .dot { animation:pulse 2s ease-in-out infinite; transform-box:fill-box; transform-origin:center; }
+      .label { fill:#F0F6FC; font-family:'Segoe UI',Helvetica,Arial,sans-serif; font-size:13px; font-weight:700; letter-spacing:3px; text-anchor:middle; opacity:1; animation:fadeIn 1s ease-out .8s both; }
+      @keyframes draw { 0% { stroke-dashoffset:1200; } 100% { stroke-dashoffset:0; } }
+      @keyframes pulse { 0%,100% { opacity:.4; transform:scale(1); } 50% { opacity:1; transform:scale(1.6); } }
+      @keyframes fadeIn { 0% { opacity:0; } 100% { opacity:1; } }
+      @media (prefers-reduced-motion: reduce) { * { animation:none !important; } }
+    </style>
+  </defs>
+  <rect width="1200" height="90" fill="#0B1020"/>
+  <path d="M0 38H1200" class="line"/>
+  <circle cx="520" cy="38" r="5" fill="#2A9D8F" class="dot"/>
+  <circle cx="600" cy="38" r="5" fill="#E9C46A" class="dot"/>
+  <circle cx="680" cy="38" r="5" fill="#F472B6" class="dot"/>
+  <text x="600" y="72" class="label">LET'S CREATE SOMETHING MEMORABLE</text>
+</svg>

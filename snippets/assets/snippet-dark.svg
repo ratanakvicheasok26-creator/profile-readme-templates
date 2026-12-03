@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200" role="img" aria-labelledby="title desc">
+  <title id="title">Dark minimal hero snippet</title>
+  <desc id="desc">A compact dark banner with an animated name and tagline.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0D1117"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2A9D8F"/>
+      <stop offset="1" stop-color="#E9C46A"/>
+    </linearGradient>
+    <style>
+      .eyebrow { fill:#8B949E; font-family:'Segoe UI',Helvetica,Arial,sans-serif; font-size:12px; font-weight:600; letter-spacing:4px; text-anchor:middle; animation:fadeUp .7s ease-out .1s both; }
+      .name { fill:#F0F6FC; font-family:'Segoe UI',Helvetica,Arial,sans-serif; font-size:54px; font-weight:800; letter-spacing:-1px; text-anchor:middle; animation:fadeUp .9s cubic-bezier(.2,.7,.2,1) .2s both; }
+      .tagline { fill:#C9D1D9; font-family:'Segoe UI',Helvetica,Arial,sans-serif; font-size:18px; text-anchor:middle; animation:fadeUp .9s ease-out .45s both; }
+      .line { transform-box:fill-box; transform-origin:left center; animation:grow .9s cubic-bezier(.2,.7,.2,1) .35s both; }
+      @keyframes fadeUp { 0% { opacity:0; transform:translateY(14px); } 100% { opacity:1; transform:translateY(0); } }
+      @keyframes grow { 0% { transform:scaleX(0); } 100% { transform:scaleX(1); } }
+      @media (prefers-reduced-motion: reduce) { * { animation:none !important; } }
+    </style>
+  </defs>
+  <rect width="1200" height="200" fill="url(#bg)"/>
+  <text x="600" y="52" class="eyebrow">HELLO, I'M</text>
+  <text x="600" y="112" class="name">Your Name</text>
+  <rect x="500" y="130" width="200" height="3" rx="1.5" fill="url(#accent)" class="line"/>
+  <text x="600" y="164" class="tagline">Student · Developer · Creator</text>
+</svg>

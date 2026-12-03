@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="80" viewBox="0 0 1200 80" role="img" aria-labelledby="title desc">
+  <title id="title">Neon Cyberpunk footer</title>
+  <desc id="desc">A neon divider with pulsing dots and a connect message.</desc>
+  <defs>
+    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="0.5" stop-color="#A78BFA"/>
+      <stop offset="1" stop-color="#F472B6"/>
+    </linearGradient>
+    <style>
+      .line { fill:none; stroke:url(#neon); stroke-width:2; stroke-dasharray:1200; opacity:1; animation:draw 2.2s ease-out both; }
+      .dot { animation:pulse 1.8s ease-in-out infinite; transform-box:fill-box; transform-origin:center; }
+      .label { fill:#67E8F9; font-family:Consolas,'Courier New',monospace; font-size:12px; font-weight:700; letter-spacing:4px; text-anchor:middle; opacity:1; animation:fadeIn 1s ease-out .7s both; }
+      @keyframes draw { 0% { stroke-dashoffset:1200; } 100% { stroke-dashoffset:0; } }
+      @keyframes pulse { 0%,100% { opacity:.45; transform:scale(1); } 50% { opacity:1; transform:scale(1.6); } }
+      @keyframes fadeIn { 0% { opacity:0; } 100% { opacity:1; } }
+      @media (prefers-reduced-motion: reduce) { * { animation:none !important; } }
+    </style>
+  </defs>
+  <rect width="1200" height="80" fill="#05010D"/>
+  <path d="M0 40H1200" class="line"/>
+  <circle cx="540" cy="40" r="4" fill="#22D3EE" class="dot"/>
+  <circle cx="600" cy="40" r="4" fill="#A78BFA" class="dot"/>
+  <circle cx="660" cy="40" r="4" fill="#F472B6" class="dot"/>
+  <text x="600" y="66" class="label">LET'S CONNECT</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200" role="img" aria-labelledby="title desc">
+  <title id="title">Clean student hero snippet</title>
+  <desc id="desc">A compact friendly banner with a name, tagline, and availability pill.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0F1B2D"/>
+      <stop offset="1" stop-color="#12213A"/>
+    </linearGradient>
+    <linearGradient id="pill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2A9D8F" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#2A9D8F" stop-opacity="0.1"/>
+    </linearGradient>
+    <style>
+      .name { fill:#F0F6FC; font-family:'Segoe UI',Helvetica,Arial,sans-serif; font-size:52px; font-weight:800; text-anchor:middle; animation:fadeUp .9s cubic-bezier(.2,.7,.2,1) .2s both; }
+      .tagline { fill:#C9D1D9; font-family:'Segoe UI',Helvetica,Arial,sans-serif; font-size:17px; text-anchor:middle; animation:fadeUp .9s ease-out .45s both; }
+      .pill { animation:fadeUp .9s ease-out .65s both, float 5s ease-in-out 1.5s infinite; }
+      .pill-text { fill:#C9D1D9; font-family:'Segoe UI',Helvetica,Arial,sans-serif; font-size:11px; font-weight:600; letter-spacing:1.5px; text-anchor:middle; }
+      .dot { animation:pulse 2s ease-in-out infinite; transform-box:fill-box; transform-origin:center; }
+      @keyframes fadeUp { 0% { opacity:0; transform:translateY(14px); } 100% { opacity:1; transform:translateY(0); } }
+      @keyframes float { 0%,100% { transform:translateY(0); } 50% { transform:translateY(-4px); } }
+      @keyframes pulse { 0%,100% { opacity:.4; transform:scale(1); } 50% { opacity:1; transform:scale(1.5); } }
+      @media (prefers-reduced-motion: reduce) { * { animation:none !important; } }
+    </style>
+  </defs>
+  <rect width="1200" height="200" fill="url(#bg)"/>
+  <circle cx="150" cy="40" r="70" fill="#2A9D8F" fill-opacity="0.08"/>
+  <circle cx="1050" cy="170" r="80" fill="#E9C46A" fill-opacity="0.07"/>
+  <text x="600" y="78" class="name">Your Name</text>
+  <text x="600" y="108" class="tagline">Student · Aspiring Developer</text>
+  <g class="pill">
+    <rect x="490" y="126" width="220" height="28" rx="14" fill="url(#pill)" stroke="#2A9D8F" stroke-opacity="0.35"/>
+    <circle cx="511" cy="140" r="4" fill="#2A9D8F" class="dot"/>
+    <text x="612" y="145" class="pill-text">OPEN TO INTERNSHIPS</text>
+  </g>
+</svg>
